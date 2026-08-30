@@ -1,0 +1,4 @@
+# Runtime dependencies for microduck-rl.
+# For development, prefer: pip install -e '.[dev]'
+gymnasium>=0.29,<1.2
+numpy>=1.24
